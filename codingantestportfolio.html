@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>upgradeina — Digital Marketing & Creative Agency</title>
+  <meta name="description" content="upgradeina is a creative digital marketing agency that transforms ideas into measurable results through content, influencers, and ads." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="logowebsite.png">
+
+  <style>
+    /* HERO background with parallax */
+    .hero-bg {
+      background-image: linear-gradient(rgba(15,23,42,0.75), rgba(2,6,23,0.75)),
+                        url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* Fade-in animation */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 1s cubic-bezier(.2,.9,.2,1);
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Smooth fade on load for hero */
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1.8s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Dark footer */
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+
+<body class="antialiased text-gray-800 bg-white">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-30 bg-white/80 backdrop-blur-sm shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center">
+        <img src="logowebsite.png" alt="upgradeina logo" class="h-12 w-auto object-contain">
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#services" class="hover:text-indigo-600">Services</a>
+        <a href="#portfolio" class="hover:text-indigo-600">Portfolio</a>
+        <a href="#contact" class="text-white bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-md">Contact</a>
+      </nav>
+
+      <div class="md:hidden">
+        <button id="mobileToggle" class="p-2" aria-label="Toggle menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden px-6 pb-6">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="#about" class="block py-2">About</a>
+        <a href="#services" class="block py-2">Services</a>
+        <a href="#portfolio" class="block py-2">Portfolio</a>
+        <a href="#contact" class="block py-2 bg-indigo-600 text-white text-center rounded-md">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg text-white text-center flex items-center justify-center h-[90vh]">
+    <div class="px-6 max-w-3xl fade-in">
+      <h1 class="text-5xl sm:text-6xl font-extrabold leading-tight">
+        Upgrade Your Brand Performance
+      </h1>
+      <p class="mt-6 text-lg text-indigo-100">
+        We craft impactful campaigns that connect creativity, data, and storytelling — helping your brand stand out and grow.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#services" class="bg-white text-indigo-700 font-semibold px-5 py-3 rounded-md shadow">Explore Services</a>
+        <a href="#contact" class="border border-white px-5 py-3 rounded-md">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="text-center" data-reveal>
+      <h2 class="text-3xl font-bold">About Us</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        upgradeina is a digital agency that helps brands grow with creativity, strategy, and results. We believe that every campaign should inspire, engage, and deliver measurable success.
+      </p>
+    </div>
+
+    <div class="mt-12 grid md:grid-cols-2 gap-10 items-center">
+      <div data-reveal>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+             class="rounded-xl shadow-lg" alt="Team collaboration">
+      </div>
+      <div data-reveal>
+        <h3 class="text-2xl font-semibold mb-3">Our Vision & Mission</h3>
+        <p class="text-gray-600 mb-3">
+         Our mission is to empower brands through digital solutions that drive results and maximize campaign performance.
+        </p>
+        <ul class="list-disc pl-5 text-gray-600 space-y-2">
+          <li>Data-driven strategies that deliver results</li>
+          <li>Collaborative and transparent partnerships</li>
+          <li>Human-centered creative storytelling</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-gray-50 py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center" data-reveal>
+      <h2 class="text-3xl font-bold">Our Services</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        We provide complete digital solutions to upgrade your brand presence and achieve your goals
+      </p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 border rounded-lg bg-white shadow-sm hover:shadow-md transition" data-reveal>
+        <h3 class="font-semibold text-lg">Digital Marketing</h3>
+        <p class="mt-2 text-gray-600 text-sm"> we help brands grow through strategic advertising, media optimization, and performance marketing.</p>
+      </div>
+
+      <div class="p-6 border rounded-lg bg-white shadow-sm hover:shadow-md transition" data-reveal>
+        <h3 class="font-semibold text-lg">Social Media Management</h3>
+        <p class="mt-2 text-gray-600 text-sm">We plan, manage, and grow your social media presence with tailored strategies and content calendars.</p>
+      </div>
+
+      <div class="p-6 border rounded-lg bg-white shadow-sm hover:shadow-md transition" data-reveal>
+        <h3 class="font-semibold text-lg">Websites Development</h3>
+        <p class="mt-2 text-gray-600 text-sm">We craft high performing websites that strengthen your digital presence and drive measurable results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="text-center" data-reveal>
+      <h2 class="text-3xl font-bold">Our Clients</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Some of our favorite projects showcasing our creative collaborations and results.</p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <img src="trisakti.png?text=Project+1" alt="Project 1" class="rounded-lg shadow-md hover:scale-105 transition-transform" data-reveal>
+      <img src="siloam.png?text=Project+2" alt="Project 2" class="rounded-lg shadow-md hover:scale-105 transition-transform" data-reveal>
+      <img src="aichaa.png" alt="Project 3" class="rounded-lg shadow-md hover:scale-105 transition-transform" data-reveal>
+    </div>
+  </section>
+
+  <!-- CONTACT + FOOTER COMBINED -->
+  <section id="contact" class="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-950 text-white py-20">
+    <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+      <div data-reveal>
+        <h2 class="text-3xl font-bold">Get in Touch</h2>
+        <p class="mt-3 text-indigo-100">We’d love to hear from you. Feel free to reach us directly or via WhatsApp.</p>
+
+        <div class="mt-6 text-sm space-y-2 text-indigo-200">
+          <div><strong>Address:</strong> Jl. Yos Sudarso Kav 30A Sunter Jaya, Jakarta Utara</div>
+          <div>
+            <strong>Email:</strong>
+            <a href="mailto:upgradeina@upgradeina.com" class="hover:text-white transition">upgradeina@upgradeina.com</a>
+          </div>
+          <div>
+            <strong>Phone / WhatsApp:</strong>
+            <a href="https://wa.me/6285947000466" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
+              +62 859-4700-0466
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm" class="bg-slate-800/80 backdrop-blur-sm text-gray-100 p-6 rounded-lg shadow-lg border border-slate-700"
+            onsubmit="return handleSubmit(event)" data-reveal>
+        <div class="grid grid-cols-1 gap-4">
+          <label class="text-sm">Name
+            <input required name="name" class="mt-1 block w-full bg-slate-900 border border-slate-700 rounded-md px-3 py-2 text-sm text-white focus:ring-2 focus:ring-indigo-500 outline-none">
+          </label>
+
+          <label class="text-sm">Company
+            <input name="company" class="mt-1 block w-full bg-slate-900 border border-slate-700 rounded-md px-3 py-2 text-sm text-white focus:ring-2 focus:ring-indigo-500 outline-none">
+          </label>
+
+          <label class="text-sm">Email
+            <input required type="email" name="email" class="mt-1 block w-full bg-slate-900 border border-slate-700 rounded-md px-3 py-2 text-sm text-white focus:ring-2 focus:ring-indigo-500 outline-none">
+          </label>
+
+          <label class="text-sm">Message
+            <textarea name="message" rows="4" class="mt-1 block w-full bg-slate-900 border border-slate-700 rounded-md px-3 py-2 text-sm text-white focus:ring-2 focus:ring-indigo-500 outline-none"></textarea>
+          </label>
+
+          <div class="flex items-center gap-3 mt-2">
+            <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md transition-all duration-300 hover:shadow-[0_0_10px_rgba(99,102,241,0.6)]">
+              Send Message
+            </button>
+            <div id="formStatus" class="text-sm text-indigo-200"></div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="mt-16 border-t border-slate-700 pt-8 text-center">
+      <div class="text-sm text-gray-400">
+        © <span id="year"></span> upgradeina. All rights reserved.<br>
+        <a href="mailto:upgradeina@upgradeina.com" class="hover:text-gray-200 transition">upgradeina@upgradeina.com</a> |
+        <a href="https://wa.me/6285947000466" target="_blank" rel="noopener noreferrer" class="hover:text-gray-200 transition">+62 859-4700-0466</a>
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileToggle && mobileMenu) {
+      mobileToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    }
+
+    // form status
+    function handleSubmit(e) {
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = 'Sending...';
+      setTimeout(() => {
+        status.textContent = 'Message sent successfully!';
+        e.target.reset();
+      }, 1000);
+      return false;
+    }
+
+    // fade-in on scroll
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
